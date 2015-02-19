@@ -14,7 +14,7 @@ Tag the code using the new version number (e.g. Yggdrasil-v1.1.3 or Yggdrasil-v1
 
 Produce the new package using Maven by running “mvn clean package”
 
-Go to the Yggdrasil GitHub web page and click on the releases link.
+Go to the Yggdrasil GitHub page and click on the releases link.
 
 Click on the “Draft a new release” button.
 * Specify the newly created tag
