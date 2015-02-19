@@ -8,7 +8,7 @@ Determine the new version variable number use the MAJOR.MINOR.PATCH format:
 
 (Proposals for a more formal definition of our versioning are welcome, so far Semantic Versioning, semver.org, has been considered.)
 
-Update the version variable in pom.xml by removing the “-SNAPSHOT” postfix. 
+Update the version variable in pom.xml by with the new version number and by removing the “-SNAPSHOT” postfix. 
 
 Tag the code using the new version number (e.g. Yggdrasil-v1.1.3 or Yggdrasil-v1.1.3-rc.2) and commit and push the change to the Yggdrasil GitHub repository.
 
