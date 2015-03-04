@@ -1,6 +1,6 @@
 The following describe the exact protocol for preservation messages between Valhal and Yggdrasil, including the transfer of metadata.
 
-The metadata must be included directly in the preservation message. Since the metadata for an entity currently only occupies a few kb, and that RabbitMQ with ease can handle messages of 100MB + size, it is much faster and easier to send the metadata inside the preservation message.
+The metadata must be included directly in the preservation message. Since the metadata for an entity currently only occupies a few kb, and that RabbitMQ with ease can handle messages of 100MB+ size, it is much faster and easier to send the metadata inside the preservation message.
 
 ### Security
 Regarding the safety for the content of the messages, we have the same approach as for the file transfer: we start using a firewall that is configured to allow communication on the ports of RabbitMQ.
