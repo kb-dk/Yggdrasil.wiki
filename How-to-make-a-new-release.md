@@ -1,4 +1,6 @@
-Determine the new version variable number use the MAJOR.MINOR.PATCH format:
+Determining the new version variable number use the 
+  <major>.<minor>.<patch>
+format:
 
 1. MAJOR version when you make large changes like implementing Restore,
 
