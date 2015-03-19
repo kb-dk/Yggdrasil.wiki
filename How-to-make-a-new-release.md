@@ -1,5 +1,5 @@
 Determining the new version variable number use the 
-  <major>.<minor>.<patch>
+     <major>.<minor>.<patch>
 format:
 
 1. MAJOR version when you make large changes like implementing Restore,
