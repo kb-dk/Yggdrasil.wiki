@@ -1,10 +1,10 @@
 Determining the new version variable number use the `<major>.<minor>.<patch>`format:
 
-1. MAJOR version when you make large changes like implementing Restore,
+1. `Major` version when you make large changes like implementing Restore,
 
-2. MINOR version when you make minor changes like adding more state messages, new metadata transformations etc., and
+2. `Minor` version when you make minor changes like adding more state messages, new metadata transformations etc., and
 
-3. PATCH version when you make backwards-compatible bug fixes.
+3. `Pathc` version when you make backwards-compatible bug fixes.
 
 (Proposals for a more formal definition of our versioning are welcome, so far Semantic Versioning, semver.org, has been considered.)
 
