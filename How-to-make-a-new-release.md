@@ -1,10 +1,8 @@
-Determining the new version variable number use the 
-     <major>.<minor>.<patch>
-format:
+Determining the new version variable number use the `<major>.<minor>.<patch>`format:
 
 1. MAJOR version when you make large changes like implementing Restore,
 
-2. MINOR version when you make minor changes like adding more state message, new metadata transformations etc., and
+2. MINOR version when you make minor changes like adding more state messages, new metadata transformations etc., and
 
 3. PATCH version when you make backwards-compatible bug fixes.
 
