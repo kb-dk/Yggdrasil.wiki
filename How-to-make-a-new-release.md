@@ -4,7 +4,7 @@ Determining the new version variable number use the `<major>.<minor>.<patch>`for
 
 2. `Minor` version when you make minor changes like adding more state messages, new metadata transformations etc., and
 
-3. `Pathc` version when you make backwards-compatible bug fixes.
+3. `Patch` version when you make backwards-compatible bug fixes.
 
 (Proposals for a more formal definition of our versioning are welcome, so far Semantic Versioning, semver.org, has been considered.)
 
