@@ -30,6 +30,7 @@ It is required that both the values of 'id' and 'model' are set, and that the el
 
 The values of the fields 'id' and 'model' are known by Yggdrasil, as they are contained in the preservation message originally send from Valhal.
 
+### Preservation states
 All three fields under 'preservation' are text strings, but only the value of the metadata field 'preservation_state', is expected. The following are valid values for 'preservation_state':
 * PRESERVATION_REQUEST_RECEIVED
 * PRESERVATION_REQUEST_RECEIVED_BUT_INCOMPLETE
@@ -45,3 +46,8 @@ All three fields under 'preservation' are text strings, but only the value of th
 * PRESERVATION_PACKAGE_UPLOAD_FAILURE
 * PRESERVATION_PACKAGE_UPLOAD_SUCCESS
 * PRESERVATION_REQUEST_FAILED
+
+### Update preservation
+
+The whole 'update' element is only used when dealing with preservation updates. 
+
