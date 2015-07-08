@@ -19,9 +19,14 @@ The preservation message must include parameters for the metadata fields and the
                      "preservation_details":"Details for the preservation state.",
                      "warc_id":"The id of the WARC file, where the data is stored."
                     }
+     "update":{
+               "uuid":"The id of the WARC-update-record",
+               "warc_id":"The id of the WARC-file containing the preservation update record",
+               "time":"The date for the updated preservation"
+              }
     }
 
-It is required that both the values of 'id' and 'model' are set, and that the field 'preservation' is available. However, it isn’t a requirement that all the metadata fields in 'preservation' are set.
+It is required that both the values of 'id' and 'model' are set, and that the element 'preservation' is available. However, it isn’t a requirement that all the metadata fields in 'preservation' are set.
 
 The values of the fields 'id' and 'model' are known by Yggdrasil, as they are contained in the preservation message originally send from Valhal.
 
