@@ -15,6 +15,7 @@ In addition to metadata the message must contain some general information about 
 * File_UUID [OPTIONAL] - Unique identifier for the content file to be downloaded and preserved.
 * Content_URI [OPTIONAL] – The URL from where the content file can be downloaded. 
 * metadata - Contains all metadata packed in XML. All the relevant fedora datastreams are inserted directly using their XML format.
+* warc_id [OPTIONAL] - Only for preservation updates. The ID of the warc-file, where it originally has been preserved. 
 
 Instance example:
 
