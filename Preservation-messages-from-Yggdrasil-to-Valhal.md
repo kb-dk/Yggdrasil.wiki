@@ -17,16 +17,20 @@ The preservation message must include parameters for the metadata fields and the
      "preservation":{
                      "preservation_state":"A valid preservation from the list.",
                      "preservation_details":"Details for the preservation state.",
-                     "warc_id":"The id of the WARC file, where the data is stored."
+                     "warc_id":"The id of the WARC file, where the metadata element is stored.",
+                     "file_warc_id":"The id of the WARC file, where the filecontent of a ContentFile is stored."
                     }
      "update":{
                "uuid":"The id of the WARC-update-record",
                "warc_id":"The id of the WARC-file containing the preservation update record",
+               "file_uuid":"The id of the WARC-update-record",
+               "file_warc_id":"The id of the WARC-file containing the preservation update record",
                "time":"The date for the updated preservation"
               }
     }
 
-It is required that both the values of 'id' and 'model' are set, and that the element 'preservation' is available. However, it isn’t a requirement that all the metadata fields in 'preservation' are set.
+It is required that both the values of 'id' and 'model' are set, and that the element 'preservation' is available. However, it isn’t a requirement that all the metadata fields in 'preservation' are set, e.g. the warc_id field should only be set, when the data has been packaged in a WARC file.
+Also, it should be noted, that only for ContentFile is the 'file_warc_id' field used, since it refers to the place, where the fileContent of the ContentFile is stored, as opposed to the 'warc_id', which is where the metadata object for the ContentFile is stored.
 
 The values of the fields 'id' and 'model' are known by Yggdrasil, as they are contained in the preservation message originally send from Valhal.
 
@@ -49,5 +53,9 @@ All three fields under 'preservation' are text strings, but only the value of th
 
 ### Update preservation
 
-The whole 'update' element is only used when dealing with preservation updates. 
+The 'update' element is only used when dealing with preservation updates. 
+By preservation update is meant updating some element, which has previously been preserved, and after some modification (e.g. added/fixed descriptive metadata, improved technical / characterization metadata) it is being preserved again in an updated version.
+
+An updated preservation is needed, since the original preserved version cannot be modified after it has been placed under preservation. 
+The original preservation version is identified through the 'UUID' (or 'FILE_UUID'), which is used as id for the WARC-record. The updated preservation version cannot use the same WARC-record-id, but instead it creates a new one, and refers back to the original preservation version through the same UUID (or 'FILE_UUID'). This new id is returned in the update-element along with the id of the WARC-file containing this updated version (either as the fields 'uuid' and 'warc_id' or 'file_uuid' and 'file_warc_id', depending on whether it is the metadata element or the file content element, which is being updated).
 
