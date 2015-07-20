@@ -14,7 +14,7 @@ In addition to metadata the message must contain some general information about 
 * Model - The Valhal model to be preserved. This is used to find the related metadata transformation script.
 * File_UUID [OPTIONAL] - Unique identifier for the content file to be downloaded and preserved.
 * Content_URI [OPTIONAL] – The URL from where the content file can be downloaded. 
-* metadata - Contains all metadata packed in XML. All the relevant fedora datastreams are inserted directly using their XML format.
+* metadata - Contains all metadata packed in XML. The relevant fedora datastreams in XML are inserted directly, and descriptive metadata in RDF are transformed into MODS-XML before inserting.
 * warc_id [OPTIONAL] - Only for preservation updates. The ID of the warc-file, where it originally has been preserved. It is used explicitly to tell Yggdrasil to make an preservation update for this element.
 
 Instance example:
