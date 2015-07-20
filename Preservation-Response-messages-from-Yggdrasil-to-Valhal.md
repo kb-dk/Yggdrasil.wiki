@@ -4,7 +4,7 @@ The preservation state and metadata on Valhal is updated via messages over Rabbi
 
 These messages are in the JSON format, and they contain the metadata to be updated and the information needed to identify which element that should have its metadata updated.
 
-The message must be sent over the common message queue for Yggdrasil and Valhal therefore a new queue for PreservationResponseMessages should be defined in the message queue configuration. The queue is under the heading 'preservation:response' in the configuration.
+The message must be sent over the common message queue for Yggdrasil and Valhal therefore a new queue for PreservationResponseMessages should be defined in the message queue configuration. The queue is under the heading 'preservation -> response' in the configuration, 'mq_config.yml'.
 
 There must be the same security for these preservation messages as for the messages sent from Valhalla to Yggdrasil.
 
@@ -15,7 +15,7 @@ The preservation message must include parameters for the metadata fields and the
      "id": "valhal:id",
      "model": "valhal:Model",
      "preservation":{
-                     "preservation_state":"A valid preservation from the list.",
+                     "preservation_state":"A valid preservation state from the list.",
                      "preservation_details":"Details for the preservation state.",
                      "warc_id":"The id of the WARC file, where the metadata element is stored.",
                      "file_warc_id":"The id of the WARC file, where the filecontent of a ContentFile is stored."
