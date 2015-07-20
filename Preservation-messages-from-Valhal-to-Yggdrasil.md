@@ -10,7 +10,7 @@ In addition to metadata the message must contain some general information about 
 
 * UUID - Unique identifier of the element that must be preserved.
 * Preservation_profile - Defines how the element is perserved in the bitrepository. This must match the bitrepository collection, in which the element is going to be preserved. 
-* Valhal_ID - ID of the element on Valhal. This is to be used in connection with the PreservationResponse messages.
+* Valhal_ID - ID of the element on Valhal. This is to be used in connection with the PreservationResponse messages. In the latest version, this corresponds with the UUID, and we are considering to remove it.
 * Model - The Valhal model to be preserved. This is used to find the related metadata transformation script.
 * File_UUID [OPTIONAL] - Unique identifier for the content file to be downloaded and preserved.
 * Content_URI [OPTIONAL] – The URL from where the content file can be downloaded. 
