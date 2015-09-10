@@ -27,12 +27,12 @@ Also, this token should only be able to be used once, it should have a timeout, 
 Another aspect of authorization is who can initiate the import operation on Valhal. It would seem wrong to allow all users to initiate the import, so it should be restricted to those Valhal-users, who have administration or curator rights.
 
 
-## ImportRequest 
+## PreservationImportRequest 
 
 The request sent from Valhal to Yggdrasil for importing a given preserved record.
 
 
-### ImportRequest JSON format definition
+### PreservationImportRequest JSON format definition
 
     {
       type: $METADATA_OR_FILE
@@ -126,12 +126,12 @@ The request sent from Valhal to Yggdrasil for importing a given preserved record
         token_timeout: Tue Aug 11 12:29:46 CEST 2015
     }
 
-## ImportResponse 
+## PreservationImportResponse 
 
 The responses sent from Yggdrasil to Valhal for importing a given preserved record.
 
 
-### ImportRequest JSON format definition
+### PreservationImportResponse JSON format definition
 
     {
       type: $METADATA_OR_FILE
